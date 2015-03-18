@@ -1,13 +1,12 @@
 
-- [Home](Home.md)
-- [A quick start for the impatient](QuickStart.md) 
-- [User Guide](UserGuide.md)
+- [Home](https://github.com/DaveParillo/code-ladder/wiki)
+- [A quick start for the impatient](https://github.com/DaveParillo/code-ladder/wiki/QuickStart.md) 
+- [User Guide](https://github.com/DaveParillo/code-ladder/wiki/UserGuide.md)
 - Chapter Specific Help
-  - [Chapter 1](WeekOne.md)
-  - [Chapter 2](WeekTwo.md)
-  - [Chapter 3](WeekThree.md)
-  - [Chapter 4](WeekFour.md)
-  - [Chapter 5](WeekFive.md)
-- [Keyboard Shortcuts](KeyboardShortcut.md)
-- [Frequently Asked Questions (FAQ)](FAQ.md)
-
+  - [Chapter 1](https://github.com/DaveParillo/code-ladder/wiki/WeekOne.md)
+  - [Chapter 2](https://github.com/DaveParillo/code-ladder/wiki/WeekTwo.md)
+  - [Chapter 3](https://github.com/DaveParillo/code-ladder/wiki/WeekThree.md)
+  - [Chapter 4](https://github.com/DaveParillo/code-ladder/wiki/WeekFour.md)
+  - [Chapter 5](https://github.com/DaveParillo/code-ladder/wiki/WeekFive.md)
+- [Keyboard Shortcuts](https://github.com/DaveParillo/code-ladder/wiki/KeyboardShortcut.md)
+- [Frequently Asked Questions (FAQ)](https://github.com/DaveParillo/code-ladder/wiki/FAQ.md)
