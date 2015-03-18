@@ -1,9 +1,9 @@
 
-- [Home](https://github.com/DaveParillo/code-ladder/wiki)
-- [A quick start for the impatient](https://github.com/DaveParillo/code-ladder/wiki/QuickStart.md) 
-- [User Guide](https://github.com/DaveParillo/code-ladder/wiki/UserGuide.md)
+- [Home](Home)
+- [A quick start for the impatient](QuickStart) 
+- [User Guide](UserGuide)
 - Chapter Specific Help
-  - [Chapter 1](https://github.com/DaveParillo/code-ladder/wiki/WeekOne.md)
+  - [Chapter 1](WeekOne)
   - [Chapter 2](https://github.com/DaveParillo/code-ladder/wiki/WeekTwo.md)
   - [Chapter 3](https://github.com/DaveParillo/code-ladder/wiki/WeekThree.md)
   - [Chapter 4](https://github.com/DaveParillo/code-ladder/wiki/WeekFour.md)
