@@ -15,14 +15,13 @@ The Menu Bar across the top contains the bare minimum of what one might expect:
     * **Exit**: Close the application.
   * **Edit**
     * **Preferences**: Opens a dialog window allowing you to enter your name, which will appear in the CodeLadder title bar.
-> > > It also is where you go to Open the Week 2 set of problems after you have completed Week 1.
+It also is where you go to Open the Week 2 set of problems after you have completed Week 1.
 
-
-> There are no _Copy_ or _Paste_ menu items.  You need to use a KeyboardShortcut if you want to perform those kinds of editing operations.
+There are no _Copy_ or _Paste_ menu items.  You need to use a KeyboardShortcut if you want to perform those kinds of editing operations.
   * **View**
     * **History**: Opens a dialog displaying all the activities you performed within code ladder.  Your instructor uses this to identify question that are particularly troublesome, or perhaps just poorly worded.
   * **Help**
-    * **Open Help**: Open a web browser tot he 'Introduction' page of this wiki.
+    * **Open Help**: Open a web browser to the 'Introduction' page of this wiki.
     * "About**: Opens a dialog that displays some information about this program.**
 
 
