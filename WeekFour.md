@@ -9,7 +9,7 @@
   * [Check Boxes](CheckBox)
   * [TryParse Functions](TryParse)
   * [Working with Strings](StringIntroduction)
-    * StringLength Property
-    * StringReplace Function
-    * ToLower Function
-    * ToUpper Function
+    * [[StringLength]] Property
+    * [[StringReplace]] Function
+    * [[ToLower]] Function
+    * [[ToUpper]] Function
