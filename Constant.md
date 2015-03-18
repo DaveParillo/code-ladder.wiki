@@ -36,10 +36,10 @@ Constants names are subject to some constraints:
     * Reserved words (If, Dim, As, New, Private)
     * Operators (`*, +, -, .`)
 
-These rules are exactly the same rules defined for [Variable](Variable.md)s.
+These rules are exactly the same rules defined for [Variable](Variable)s.
 
 ## Naming Conventions ##
-Due to the special nature of constants, naming conventions are used to help readers easily distinguish them from [Variable](Variable.md)s.  Typically constants are always declared using upper case characters with an underscore between words, if needed.
+Due to the special nature of constants, naming conventions are used to help readers easily distinguish them from [Variable](Variable)s.  Typically constants are always declared using upper case characters with an underscore between words, if needed.
 
 Here are some examples of constant declarations:
 ```vb.net

@@ -53,7 +53,7 @@ The condition usually results from a comparison of two values,
 but it can be any expression that evaluates to a Boolean Data Type value (_True_ or _False_).
 This includes values of other data types, such as numeric types, that have been converted to Boolean.
 
-This treatment of condition is the same as in the [IfThen](IfThen.md) statement.
+This treatment of condition is the same as in the [If Then](IfThen) statement.
 
 You can nest Do loops by putting one loop within another.
 You can also nest different kinds of control structures within each other.

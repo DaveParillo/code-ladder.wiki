@@ -29,7 +29,7 @@ A _Literal_ is the term used to describe assigning an actual value to a variable
 as opposed to retrieving the value from a function or property.
 
 When assigning a literal to a variable, you must ensure the literal is the correct size for your data type,
-otherwise the compiler with throw an error.  This is especially true if you have [OptionStrict](OptionStrict.md) set to _On_.
+otherwise the compiler with throw an error.  This is especially true if you have [Option Strict](OptionStrict) set to _On_.
 
 Table of Literals
 

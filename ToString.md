@@ -22,7 +22,7 @@ lblNumber.text = intVal.ToString()    ' Converts integer 123 to string "123" '
 # Format Strings #
 
 The ToString function has an important feature missing from the
-[CStr](TypeConversion#Explicit_Type_Conversion.md) function - the ability
+[CStr](TypeConversion#Explicit_Type_Conversion) function - the ability
 to control the resulting appearance of the string.
 
 For example:

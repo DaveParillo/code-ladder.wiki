@@ -1,6 +1,6 @@
 # The Visible Property #
 
-The Visible property is a _**[Boolean](Boolean.md)**_ property of a Control.
+The Visible property is a _**[Boolean](Boolean)**_ property of a Control.
 
 If the Visible property = True, then the Control will be visible at runtime.
 

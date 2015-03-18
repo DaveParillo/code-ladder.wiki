@@ -1,6 +1,6 @@
 # The AutoSize Property #
 
-The AutoSize property is a _**[Boolean](Boolean.md)**_ property of a Control.
+The AutoSize property is a _**[Boolean](Boolean)**_ property of a Control.
 
 If the AutoSize property = True, then the Control will automatically resize itself to fit its contents.
 

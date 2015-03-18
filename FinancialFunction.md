@@ -36,7 +36,7 @@ The PMT Function is a member of the Microsoft.VisualBasic.Financial namespace.
 
 ## Exceptions ##
 If the **NPer** argument = 0, then a System.ArgumentException is thrown.
-See [TryCatch](TryCatch.md) for how to handle exceptions.
+See [Try Catch](TryCatch) for how to handle exceptions.
 
 
 ## Example ##

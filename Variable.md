@@ -44,7 +44,7 @@ Variable names are subject to some constraints:
 
 ## Variable Naming Conventions ##
 In Visual Basic, it's common to use a prefix as part of the variable name.
-This is especially common for [Controls](Controls.md), but can be used for any variable.
+This is especially common for [Controls](Controls), but can be used for any variable.
 
 Typocal prefix notion used for controls:
 

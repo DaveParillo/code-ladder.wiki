@@ -15,7 +15,7 @@ Computer programmers use _**tools**_ to transform _**text**_ into a form the mac
 ## Parts of a program ##
 
   * Statement
-    * A single programming 'sentence'.  More about statements [here](#Statements.md)
+    * A single programming 'sentence'.  More about statements [here](#Statements)
 
   * Functions and Subroutines
     * Groups of statements working together performing a single task

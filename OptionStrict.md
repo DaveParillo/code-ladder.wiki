@@ -9,7 +9,7 @@ Implicit narrowing conversions are not
   * A decimal cannot be assigned to an integer
   * A double cannot be assigned to a single
 
-[Explicit type conversions](TypeConversion#Explicit_Type_Conversion.md) are always allowed.
+[Explicit type conversions](TypeConversion#Explicit_Type_Conversion) are always allowed.
 
 Option Strict On is recommended to help catch errors
   * Type Conversion Runtime Errors
