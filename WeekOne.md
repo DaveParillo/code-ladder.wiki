@@ -4,3 +4,4 @@
   * [What is a program?](WeekOneProgram)
   * [What is Visual Basic?](WeekOneBasic)
   * [Visual Basic Controls](Controls)
+  * [Visual Basic Comments](Comments)
