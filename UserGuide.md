@@ -11,7 +11,11 @@ The Menu Bar across the top contains the bare minimum of what one might expect:
   * **File**
     * **New**: Deletes all progress and data from the current week and restarts
     * **Save**: Forces a save.  Saved files are always stored in the same folder containing the CodeLadder program.
-> > > You don't ever actually need to manually save.  CodeLadder will automatically save your progress each time you answer a question correctly.  This menu item is mainly for those who don't trust software.
+
+      You don't ever actually need to manually save.  
+      CodeLadder will automatically save your progress each time you answer a question correctly.  
+      This menu item is mainly for those who don't trust software.
+
     * **Exit**: Close the application.
   * **Edit**
     * **Preferences**: Opens a dialog window allowing you to enter your name, which will appear in the CodeLadder title bar.
