@@ -75,7 +75,11 @@ Some questions may contain a link to question specific help.  If it exists, you 
 Each time you answer a question correctly, the code from the Your Code area is appended to the Code Bin.
 
 This happens no matter how many times you answer a question correctly.
+Many questions have more than one correct solution and you can save them all in your code bin.
 
-By answering questions you are building up your own library of working examples in you can use elsewhere.
+By answering questions you are building up your own library of working examples you can use elsewhere.
 
 The Code Bin can be a useful resource when working on your projects and I recommend that you take advantage of it.
+
+
+

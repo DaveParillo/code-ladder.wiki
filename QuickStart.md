@@ -25,4 +25,9 @@ If you want to jump to another problem set, open the Preferences Dialog in _Edit
     * If code ladder says you solved the problem, congratulations, move on to the next problem
     * Otherwise, review the errors or hints shown in the Results TextBox, modify your code and try again
 
+## Using the results ##
+
+After you answer each problem correctly, the answer is saved in the [My Code Bin](UserGuide#5-my-code-bin) tab.
+
+You are free to refer to your code bin when working on other homework or your programming projects.
 
