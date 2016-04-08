@@ -68,8 +68,16 @@ After typing your code, you press the **Evaluate!** button to see the results.
 
 Results are displayed in the bottom section.
 
-Some questions may contain a link to question specific help.  If it exists, you can click it to launch a new browser window which will display information that might help you if you are stuck.
+Some questions may contain a link to question specific help.  
+If it exists, you can click the link to launch a new browser window.
+It will display a page from this wiki most closely related to the problem. 
+Not all pages have a help link.
 
+The editor is simple, but does attempt to display source code using the same styles
+as found in Visual Studio by default. There are no toolbar or menu items for edit controls,
+however, a large set of [keyboard shortcuts](KeyboardShortcut) are available.
+You can use shortcuts to cut, copy, and paste text, indent blocks of text or navigate around.
+The code editor will attempt to auto-indent your code as you type, but it doesn't always get it right.
 
 ## 5 My Code Bin ##
 Each time you answer a question correctly, the code from the Your Code area is appended to the Code Bin.
