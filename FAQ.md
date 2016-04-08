@@ -17,3 +17,15 @@ The file name is of the form `Week_NSavedGame.dat`, where _N_ is the week number
 Do **NOT** upload the `CodeLadder.exe`.
 Your homework is saved in the data file.  It's not in the executable program.
 Uploading the exe file is one of the most common mistakes people make when handing in homework.
+
+
+# Why don't line numbers start at 1? #
+
+The part of the program you see and can edit is only a part of a complete 'puzzle'.
+There is almost always at least a few lines of code that needs to be written before 
+the actual editable part is displayed.
+
+If you are interested, the complete source code for every question is visible in the
+"All Problem #n Code" tab.  See the UserGuide for more information.
+
+
