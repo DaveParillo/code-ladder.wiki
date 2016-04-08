@@ -26,6 +26,6 @@ There is almost always at least a few lines of code that needs to be written bef
 the actual editable part is displayed.
 
 If you are interested, the complete source code for every question is visible in the
-"All Problem #n Code" tab.  See the UserGuide for more information.
+"All Problem #n Code" tab.  See the [user guide](UserGuide) for more information.
 
 
